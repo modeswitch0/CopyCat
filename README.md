@@ -136,6 +136,3 @@ CopyCat/
 
 After editing the extension's source files, open `chrome://extensions/` and click the reload icon on the CopyCat extension card to load your changes.
 
-## License
-
-No license has been added to this repository. Unless a license is added, standard copyright applies; others do not automatically receive permission to reuse, modify, or redistribute the code.
