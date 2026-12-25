@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CopyCat</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="CopyCat" class="brand-icon" />
+        <div>
+          <h1 class="brand-title">CopyCat</h1>
+          <p class="brand-sub">Copy text from videos, images &amp; anywhere</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Primary Capture CTA -->
+    <section class="cta-section">
+      <button type="button" id="btn-capture" class="capture-btn">
+        <span class="capture-btn-main">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 8V5a1 1 0 0 1 1-1h3"/>
+            <path d="M20 8V5a1 1 0 0 0-1-1h-3"/>
+            <path d="M4 16v3a1 1 0 0 0 1 1h3"/>
+            <path d="M20 16v3a1 1 0 0 1-1 1h-3"/>
+            <line x1="9" y1="12" x2="15" y2="12"/>
+            <line x1="12" y1="9" x2="12" y2="15"/>
+          </svg>
+          <span>Capture Text from Screen</span>
+        </span>
+        <kbd id="shortcut-kbd" class="kbd">Alt+Shift+C</kbd>
+      </button>
+      <div id="error-banner" class="error-banner" hidden></div>
+    </section>
+
+    <!-- Settings -->
+    <section class="panel">
+      <div class="field-row">
+        <label for="select-lang" class="field-label">OCR Language</label>
+        <select id="select-lang" class="select">
+          <option value="eng">English (Offline)</option>
+          <option value="eng+ara">English + Arabic</option>
+          <option value="ara">Arabic</option>
+          <option value="spa">Spanish</option>
+          <option value="fra">French</option>
+          <option value="deu">German</option>
+          <option value="jpn">Japanese</option>
+          <option value="chi_sim">Chinese (Simplified)</option>
+          <option value="kor">Korean</option>
+          <option value="rus">Russian</option>
+          <option value="por">Portuguese</option>
+          <option value="ita">Italian</option>
+          <option value="tur">Turkish</option>
+        </select>
+      </div>
+
+      <label class="toggle-row">
+        <span class="toggle-info">
+          <span class="toggle-title">Enhance dark &amp; video text</span>
+          <span class="toggle-desc">Boosts subtitles, dark code editors &amp; slides</span>
+        </span>
+        <input type="checkbox" id="toggle-enhance" class="toggle-input" checked />
+        <span class="toggle-slider"></span>
+      </label>
+
+      <label class="toggle-row">
+        <span class="toggle-info">
+          <span class="toggle-title">YouTube player button</span>
+          <span class="toggle-desc">Adds a black cat icon inside YouTube videos</span>
+        </span>
+        <input type="checkbox" id="toggle-yt" class="toggle-input" checked />
+        <span class="toggle-slider"></span>
+      </label>
+    </section>
+
+    <!-- Recent History -->
+    <section class="history-section">
+      <div class="history-header">
+        <h2 class="section-title">Recent Copies</h2>
+        <button type="button" id="btn-clear-history" class="text-btn" hidden>Clear all</button>
+      </div>
+      <div id="history-list" class="history-list"></div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
